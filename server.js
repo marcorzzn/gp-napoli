@@ -59,6 +59,6 @@ if (isMain) {
   const host = '0.0.0.0';
   const app = createApp();
   app.listen(port, host, () => {
-    console.log(`Uno com escada rodando em http://${host}:${port}`);
+    console.log(`Gran Premio di Napoli in esecuzione su http://${host}:${port}`);
   });
 }

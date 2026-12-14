@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Fiat Uno Mille EP 1996 com escada no teto — três circuitos 3D WebGPU no navegador.",
+  "description": "Gran Premio di Napoli: circuiti 3D in WebGPU nel browser (basato su viktorkav/uno-com-escada).",
   "scripts": {
     "dev": "node server.js",
     "start": "node server.js",
